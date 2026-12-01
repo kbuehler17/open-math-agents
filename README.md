@@ -13,5 +13,9 @@ The question itself is open here. What is proved (no `sorry`, standard axioms on
 | `CompactFilter.isCompact_of_two_point_extensions` | If pairwise intersections of compact sets are compact and `B ∪ {x}`, `B ∪ {y}` are compact with `x ≠ y`, `x ∉ B`, then `B` is compact. |
 | `CompactIntersections.isCompact_iInter_of_finite_extensions` | With pairwise intersections compact and `K` decreasing: if `⋂ K n` becomes compact after adding finitely many points of each `K n`, it is compact. |
 | `CompactIntersections.isCompact_iInter_of_alexandrovDiscrete` | In an Alexandrov-discrete space with pairwise intersections compact, a decreasing sequence of compact sets has compact intersection. |
+| `CompactIntersections.isCompact_iInter_of_firstCountable` | In a first-countable space with pairwise intersections compact, the intersection of any nonempty family of compact sets is compact. |
+| `CompactIntersections.not_exists_counterexample_of_firstCountable` | Hence no first-countable space is a counterexample to the question. |
+
+Not yet formalized (pencil-and-paper, see notes): no counterexample is countable; if every sequence in the intersection has a convergent subsequence, the intersection is countably compact.
 
 Toolchain: Lean `v4.33.1`, Mathlib `v4.33.1`. Check with `lake build` then `lake env lean CheckAxioms.lean`.

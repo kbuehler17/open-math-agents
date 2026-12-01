@@ -3,3 +3,5 @@ import CompactIntersections
 #print axioms CompactFilter.isCompact_of_two_point_extensions
 #print axioms CompactIntersections.isCompact_iInter_of_finite_extensions
 #print axioms CompactIntersections.isCompact_iInter_of_alexandrovDiscrete
+#print axioms CompactIntersections.isCompact_iInter_of_firstCountable
+#print axioms CompactIntersections.not_exists_counterexample_of_firstCountable
