@@ -1,0 +1,5 @@
+import CompactIntersections
+#print axioms CompactFilter.no_topology_compact_iff_finite_or_mem
+#print axioms CompactFilter.isCompact_of_two_point_extensions
+#print axioms CompactIntersections.isCompact_iInter_of_finite_extensions
+#print axioms CompactIntersections.isCompact_iInter_of_alexandrovDiscrete

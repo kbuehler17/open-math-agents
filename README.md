@@ -1,0 +1,17 @@
+# CompactIntersections
+
+Lean 4 / Mathlib lemmas around the question (MathOverflow 512896):
+
+> Is there a topological space in which the intersection of any two compact sets is compact,
+> but some countable intersection of compact sets is not?
+
+The question itself is open here. What is proved (no `sorry`, standard axioms only):
+
+| Declaration | Statement |
+|---|---|
+| `CompactFilter.no_topology_compact_iff_finite_or_mem` | No topology has compact sets exactly "finite, or in `F`" for a proper filter `F` containing all cofinite sets. |
+| `CompactFilter.isCompact_of_two_point_extensions` | If pairwise intersections of compact sets are compact and `B ∪ {x}`, `B ∪ {y}` are compact with `x ≠ y`, `x ∉ B`, then `B` is compact. |
+| `CompactIntersections.isCompact_iInter_of_finite_extensions` | With pairwise intersections compact and `K` decreasing: if `⋂ K n` becomes compact after adding finitely many points of each `K n`, it is compact. |
+| `CompactIntersections.isCompact_iInter_of_alexandrovDiscrete` | In an Alexandrov-discrete space with pairwise intersections compact, a decreasing sequence of compact sets has compact intersection. |
+
+Toolchain: Lean `v4.33.1`, Mathlib `v4.33.1`. Check with `lake build` then `lake env lean CheckAxioms.lean`.
