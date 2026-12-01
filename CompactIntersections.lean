@@ -3,3 +3,4 @@ import CompactIntersections.Alexandrov
 import CompactIntersections.FirstCountable
 import CompactIntersections.Trap
 import CompactIntersections.Sequential
+import CompactIntersections.Countable

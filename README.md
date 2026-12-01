@@ -18,7 +18,9 @@ The question itself is open here. What is proved (no `sorry`, standard axioms on
 | `CompactIntersections.isCompact_inter_iInter_of_inter_subset` | Trap lemma: a compact set meeting some `K n` only inside `E = ⋂ K i` has compact trace on `E`. |
 | `CompactIntersections.isCompact_range_of_tendsto_of_notMem_iInter` | A sequence in `E` converging to a point outside `E` has compact range. |
 | `CompactIntersections.exists_subset_of_monotone_open_cover_iInter` | If every sequence in `E` has a convergent subsequence, then `E` is countably compact. |
+| `CompactIntersections.isCompact_iInter_of_countable` | In a countable space with pairwise intersections compact, the intersection of any nonempty family of compact sets is compact. |
+| `CompactIntersections.not_exists_counterexample_of_countable` | Hence no countable space is a counterexample. |
 
-Not yet formalized (pencil-and-paper, see notes): no counterexample is countable (Baire category in the Stone remainder).
+So a counterexample, if one exists, is uncountable, not first-countable and not Alexandrov-discrete.
 
 Toolchain: Lean `v4.33.1`, Mathlib `v4.33.1`. Check with `lake build` then `lake env lean CheckAxioms.lean`.

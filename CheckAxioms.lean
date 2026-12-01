@@ -8,3 +8,5 @@ import CompactIntersections
 #print axioms CompactIntersections.isCompact_inter_iInter_of_inter_subset
 #print axioms CompactIntersections.isCompact_range_of_tendsto_of_notMem_iInter
 #print axioms CompactIntersections.exists_subset_of_monotone_open_cover_iInter
+#print axioms CompactIntersections.isCompact_iInter_of_countable
+#print axioms CompactIntersections.not_exists_counterexample_of_countable
