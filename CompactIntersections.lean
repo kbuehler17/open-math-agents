@@ -1,3 +1,5 @@
 import CompactIntersections.Filter
 import CompactIntersections.Alexandrov
 import CompactIntersections.FirstCountable
+import CompactIntersections.Trap
+import CompactIntersections.Sequential
